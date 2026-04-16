@@ -1,0 +1,14 @@
+def key_value(sentence):
+    result = {}
+    
+    for ch in sentence:
+        if ch != " ":
+            if ch in result:
+                result[ch] += 1
+            else:
+                result[ch] = 1
+    
+    return result
+
+text = input("Enter a sentence: ")
+print(key_value(text))
